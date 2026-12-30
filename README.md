@@ -1,52 +1,36 @@
-# Rifat Personal Identity Website — Updated Portfolio
+# Molla Mohammad Rifat Osama — Modern Animated Portfolio V5
 
-A responsive, animated personal portfolio for Molla Mohammad Rifat Osama.
+A responsive, animated personal identity and developer portfolio. Built as a static website.
+
+## Main features
+- Modern dark premium design, responsive on phones and desktops
+- Two supplied developer portrait photos (WebP)
+- Animated role text, floating chips, orbit ring, ambient glow and scroll reveal
+- Mobile navigation, scroll progress and back-to-top control
+- Profile, interests, projects and social profile sections
+- Person, ProfilePage and WebSite JSON-LD structured data
+- Canonical, Open Graph, Twitter metadata, robots.txt and sitemap.xml
 
 ## Project structure
+- `index.html` — page, SEO metadata and structured data
+- `css/style.css` — complete responsive design and animations
+- `js/main.js` — interactions and social cards
+- `js/links.js` — editable social URLs
+- `assets/developer-portrait-1.webp`, `assets/developer-portrait-2.webp` — supplied photos
+- `assets/favicon.svg` — favicon
+- `blogger-page.html`, `blogger-head-snippet.html` — separate Blogger materials
 
-```text
-rifat_identity_updated/
-├── index.html
-├── vercel.json
-├── robots.txt
-├── sitemap.xml
-├── README.md
-├── assets/
-│   ├── developer-portrait-1.webp
-│   ├── developer-portrait-2.webp
-│   └── favicon.svg
-├── css/
-│   └── style.css
-└── js/
-    ├── main.js
-    └── links.js
-```
+## Social links
+Edit `js/links.js`. Existing supplied links have been retained. Replace `#` placeholders with confirmed public URLs for the remaining Facebook, Telegram, GitHub, TikTok, Discord, X and Instagram profiles. Do not add private links, passwords or tokens.
 
-## Update social links
+## Deploy to Vercel
+1. Extract this ZIP.
+2. Upload the contents of this folder to the root of a GitHub repository.
+3. Import the repository into Vercel.
+4. Framework preset: Other; build command: blank; output directory: blank/default.
+5. Deploy.
 
-Open `js/links.js` and replace each `"#"` with the matching public URL.
-Pre-filled links: one Facebook, two Telegram links, and one GitHub.
-Slots included: 4 Facebook, 10 Telegram, 5 GitHub, 1 YouTube and 2 TikTok.
+The current canonical URL is `https://mollamohammadrifatosama.vercel.app/`. If you deploy elsewhere, update canonical, Open Graph and JSON-LD URLs in `index.html`, and the URL in `sitemap.xml` and `robots.txt`.
 
-Do not publish passwords, private access tokens, or personal contact details you do not want public.
-
-## Deploy to Vercel using GitHub
-
-1. Extract this ZIP on your device.
-2. Create a public GitHub repository, e.g. `rifat-personal-identity`.
-3. Upload the CONTENTS of this folder to the repository root (not the ZIP alone).
-4. Import the repository in Vercel.
-5. Framework Preset: Other. Build Command: leave empty. Output Directory: leave empty/default.
-6. Deploy.
-
-## SEO after deployment
-
-The site includes a canonical URL, description, Open Graph tags, Person JSON-LD and robots directives.
-If you deploy to a different domain, update the canonical, Open Graph and JSON-LD URLs in `index.html`, plus `sitemap.xml`.
-Submit the site in Google Search Console and request indexing. Search indexing and Knowledge Panels are controlled by Google and are not guaranteed.
-
-## Notes
-
-- The two supplied portraits are included as optimized WebP files.
-- Social links marked `#` are placeholders and must be replaced.
-- This is a static site; no backend or database is required.
+## Google Search
+After deployment, add and verify the website in Google Search Console and submit `/sitemap.xml`. Request indexing for the homepage. Structured data helps search engines understand the page, but Google controls indexing, AI Overviews, rankings and Knowledge Panels; no code can guarantee a particular result.
